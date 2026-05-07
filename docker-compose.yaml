@@ -5,7 +5,7 @@ services:
     build:
       context: ./client
       dockerfile: Dockerfile
-    container_name: frontend-app
+    container_name: frontend-app 
     ports:
       - "80:80"
     networks:
